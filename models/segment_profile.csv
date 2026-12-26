@@ -1,0 +1,4 @@
+cluster,customers,tenure,MonthlyCharges,n_services,month_to_month,churn_rate,avg_predicted_risk,segment,suggested_action
+0,2232,56.32392473118279,88.65418906810035,4.116935483870968,0.17652329749103943,0.1339605734767025,0.13611659167693474,Loyal long-term,No discounts needed; use loyalty rewards and referral offers.
+1,1165,42.03090128755365,24.501330472103003,0.23261802575107296,0.006008583690987125,0.019742489270386267,0.037822404696498675,Stable,Keep monitoring; good targets for cross-selling extra services.
+2,3646,14.621228743828853,62.99956116291826,1.3420186505759737,0.9528250137136588,0.4243006034009874,0.4173162242035475,New and at risk,Onboarding call and an offer to move to a longer contract.
